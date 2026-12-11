@@ -226,3 +226,4 @@ data/*.csv
 models/
 .env
 __pycache__/
+data/*.zip
